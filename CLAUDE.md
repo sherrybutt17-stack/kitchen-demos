@@ -1117,3 +1117,6 @@ back into the markup.**
 Media is still 94–96% of each homepage. The next real gain is hosting the three hero
 videos as normal files instead of inlining them, which would roughly halve first paint.
 That trades away one-file-paste convenience, so it is the client's call.
+
+## Delegation
+When handing work to a subagent, use the `worker` agent instead of `fork`, unless the task needs this conversation's full context.
